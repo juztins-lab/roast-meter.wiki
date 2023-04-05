@@ -44,7 +44,7 @@
 
 ## Installation and Assembly
 
-Assembling the roast meter is relatively simple and anyone with a bit of basic tinkering skills should be able to make the roast meter. The hardest part is probably cutting the glass, but since you have most likely bought an ample amount then you can afford to break some.
+Assembling the Roast Meter is relatively simple and anyone with a bit of basic tinkering skills should be able to make the Roast Meter. The hardest part is probably cutting the glass, but since you have most likely bought an ample amount then you can afford to break some.
 
 ### 3D Print the Case
 
