@@ -10,4 +10,4 @@ Here's why:
 
 - Commercial grade roast meters are very expensive
 - Chips and sensors are readily available/cheap and easy to get going.
-- At the end of the guide, you will have a ~100$ roast meter, that is consistent and can help you get the most out of your roast.
+- At the end of the guide, you will have a ~$100 roast meter, that is consistent and can help you get the most out of your roast.
