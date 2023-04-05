@@ -82,8 +82,8 @@ It's a good idea to connect the electronic components together and test them bef
 
 The Artemis Thing Plus supports the Arduino standard. Refer to the Arduino and Sparkfun websites for detailed instructions or updates.
 
-- Install the Arduino IDE software you downloaded onto your computer.
-- Launch the IDE and open the "roast\_meter.ino" file from the src folder on GitHub
+- Install the Arduino IDE software you downloaded onto your computer using this [guide](https://learn.sparkfun.com/tutorials/installing-arduino-ide)
+- Copy the [roast_meter.ino](https://github.com/juztins-lab/roast-meter/blob/main/src/roast_meter.ino) source code file to your computer and open it in the Arduino IDE.
 - Install the Board Manager in the IDE using this [guide](https://learn.sparkfun.com/tutorials/artemis-development-with-arduino?_ga=2.2886777.830565863.1676798314-1161989038.1673857417)
 - Install the Micro OLED and MAX3101 libraries (ZIP file) you downloaded using this [guide](https://learn.sparkfun.com/tutorials/installing-an-arduino-library)
 - Connect to the electronics from within the IDE as follows:
