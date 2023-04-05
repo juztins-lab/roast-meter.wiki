@@ -56,6 +56,8 @@ First choose the right 3D print models. The base is the same for both the batter
 
 ### Cut and test fit glass in the case lid
 
+(*Note: Some have tried using slide cover slips to avoid this step.  But the cover slips are too thin and will break in use.)
+
 - Take a lab slide and measure 25 mm length and mark with a permanent marker on the glass.
 - Place the glass on a hard surface and place a ruler (Best is metal) on the glass and score a line in the glass with the Stanley/X-Acto knife.
 - Move the slide to the edge of a hard surface right at the score line. Place the metal ruler on top of the slide at the score line. While wearing safety gloves, gently lift the slide to break the glass. You should end up with a piece that is approximately 25 x 25 mm
