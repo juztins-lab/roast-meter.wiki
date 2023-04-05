@@ -107,20 +107,19 @@ If everything is uploaded correctly, you should see a message on the display to 
 
 ### Install electronics in 3D printed lid
 
-![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20Lid%20CLose%20up.jpg)
-
-
 - Connect the MAX 30101 sensor and Micro OLED display using the 50mm QWIIC cable.
 - Use M3 x 4mm screws to install the components as shown. Tighten the screws gently.
 
-### Install electronics in 3D printed base and attach lid
+![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20Lid%20CLose%20up.jpg)
 
-![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20switch%20and%20battery.jpg)
+### Install electronics in 3D printed base and attach lid
 
 - Connect the Micro OLED display to the Artemis Thing Plus using the 100mm QWIIC cable.
 - Use M3 x 4mm screws to install Artemis Thing Plus as shown. Tighten the screws gently.
 - Attach the lid to the base using the M3 x 16mm screws. Tighten the screws gently.
 - If you are not including the battery option, your Roast Meter is now ready for use! Simply connect it to a USB-C cable which is attached to a power source (computer, external battery or wall wart).
+
+![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20switch%20and%20battery.jpg)
 
 ### Internal Battery Option
 
