@@ -73,7 +73,7 @@ First choose the right 3D print models. The base is the same for both the batter
 - Move the slide to the edge of a hard surface right at the score line. Place the metal ruler on top of the slide at the score line. While wearing safety gloves, gently lift the slide to break the glass. You should end up with a piece that is approximately 25 x 25 mm
 - Verify the glass fits in the 3D printed top. You may need to lightly sand the case or nip the edges of the glass with the Stanley/X-Acto knife to achieve fit.
 
-![](https://github.com/juztins-lab/roast-meter/blob/main/assets/Cut%20Glass.jpg)
+<img src="https://github.com/juztins-lab/roast-meter/blob/main/assets/Cut%20Glass.jpg" width=50% height=50%>
 
 ### Glue the glass into the case lid
 
