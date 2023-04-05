@@ -120,7 +120,7 @@ If everything is uploaded correctly, you should see a message on the display to 
 - If you are not including the battery option, your Roast Meter is now ready for use! Simply connect it to a USB-C cable which is attached to a power source (computer, external battery or wall wart).
 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20switch%20and%20battery.jpg)
-(*Note: cardboard shield in this photo to limit light reflection is optional and not needed.)
+(*Note: The cardboard shield's purpose in this photo is to limit light reflection.  It is optional and not required.)
 
 ### Internal Battery Option
 
