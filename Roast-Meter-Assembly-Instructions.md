@@ -126,8 +126,5 @@ For convenience, an optional rechargeable battery and power switch can be instal
   - Mount the battery into the case using double sided tape or Velcro.
   - Install the switch to the lid using the M2 x 2mm screws, and attach the lid to the base using the M3 x 16mm screws. Tighten the screws gently.
 
-## Users Guide
-
-Under development.
 
 Rev. 1.0 5
