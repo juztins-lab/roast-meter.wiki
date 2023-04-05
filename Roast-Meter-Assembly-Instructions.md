@@ -114,7 +114,7 @@ If everything is uploaded correctly, you should see a message on the display to 
 
 For convenience, an optional rechargeable battery and power switch can be installed in the Roast Meter. When a USB-C cable attached to a power source is connected, it will both power the Roast Meter and charge the battery. This option requires soldering equipment and skills.
 
-- Check that the polarity of the LiPo battery you purchased matches the JST connector on the Artemis Thing Plus. If it doesn't you need to swap the leads on the battery connector. _**Failure to do this will damage the electronics**_.
+- Check that the polarity of the LiPo battery you purchased matches the JST connector on the Artemis Thing Plus. If it doesn't you need to swap the leads on the battery connector. **FAILURE TO DO THIS WILL DAMAGE THE ELECTRONICS**.
   - Gently lift the plastic on the battery's JST connector with the Stanley/X-Acto knife just enough to allow you to pull a power lead free. Do this one at a time and be careful because the plastic is easy to break. Swap and insert the leads back into the battery's JST connector until it clicks.
 - Installing the power switch:
   - Cut two strands of wire to 100mm, then strip the ends and tin with solder.
