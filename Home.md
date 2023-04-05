@@ -1,1 +1,13 @@
-Welcome to the roast-meter wiki!
+<img src="https://github.com/juztins-lab/roast-meter/blob/main/assets/logo.png" width=25% height=25%>
+
+# Welcome to the roast-meter wiki!
+
+## About The Project
+
+Starting into home roasting I've quickly realized the importance of a roast meter to evaluate the color of the coffee, this helps you better target different end temperatures / time but retain the same level of color and see how it influences taste.
+
+Here's why:
+
+- Commercial grade roast meters are very expensive
+- Chips and sensors are readily available/cheap and easy to get going.
+- At the end of the guide, you will have a ~100$ roast meter, that is consistent and can help you get the most out of your roast.
