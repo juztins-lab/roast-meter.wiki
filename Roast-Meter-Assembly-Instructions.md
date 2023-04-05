@@ -1,7 +1,5 @@
 <img src="https://github.com/juztins-lab/roast-meter/blob/main/assets/logo.png" width=25% height=25%>
 
-# Roast Meter Assembly Instructions
-
 ## About The Project
 
 Starting into home roasting I've quickly realized the importance of a roast meter to evaluate the color of the coffee, this helps you better target different end temperatures / time but retain the same level of color and see how it influences taste.
