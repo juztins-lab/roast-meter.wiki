@@ -1,4 +1,4 @@
-[[https://github.com/juztins-lab/roast-meter/assets/logo.png]]
+[[https://github.com/juztins-lab/roast-meter/assets/logo.png|alt=logo]]
 
 '''About The Project'''
 
