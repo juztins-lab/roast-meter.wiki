@@ -1,20 +1,3 @@
-<!-- PROJECT LOGO -->
-<br />
-<p align="center">
-    <a href="https://github.com/juztins-lab/roast-meter">
-        <img src="assets/logo.png" alt="Logo" width="80" height="80">
-    </a>
-<h3 align="center"><a href="https://github.com/juztins-lab/roast-meter">Roast Meter</a></h3>
-    <p align="center">
-        An awesome DIY projects that will help you get better consistent roasts by measuring roast color between batches
-        <br />
-        <br />
-        <a href="https://github.com/juztins-lab/roast-meter/issues">Report Bug</a>
-        •
-        <a href="https://github.com/juztins-lab/roast-meter/issues">Request Feature</a>
-    </p>
-</p>
-
 '''About The Project'''
 
 Starting into home roasting I've quickly realized the importance of a roast meter to evaluate the color of the coffee, this helps you better target different end temperatures / time but retain the same level of color and see how it influences taste.
