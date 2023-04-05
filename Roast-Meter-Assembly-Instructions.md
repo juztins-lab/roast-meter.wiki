@@ -70,7 +70,7 @@ First choose the right 3D print models. The base is the same for both the batter
 - Place 4 tiny drops of super glue on the 3D printed to, where the glass needs to go.
 - With glue less is more; we are really talking about a tiny drop. Keep the glue ~5mm from the sample port hole in the lid to avoid having it intrude on the glass.
 - Place the glass carefully so that it is tight on the top corner of the chamfer made for the glass, press firmly and wait for glue to cure.
-- Wait for the glue to cure and make sure you clean the glass properly for any residue of glue
+- Wait for the glue to cure and make sure you clean the glass properly for any residue of glue using isopropyl alcohol.
 
 ### Assemble electronics
 
