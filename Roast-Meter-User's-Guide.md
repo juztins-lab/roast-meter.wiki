@@ -15,14 +15,14 @@
 
 # General Usage Instructions
 
-Regardless of whether you are calibrating or taking measurements, please follow these general guidelines when using the Roast Meter
+Regardless of whether you are calibrating or taking measurements, please follow these general guidelines when using the Roast Meter:
 - Power on Roast Meter and allow to stabilize for 3-5 minutes.
 - Use it at room temperature with room temperature substances.
 - If the sensor glass is dirty, clean with isopropyl alcohol.
-- If the substance clumps, consider WDT before applying to the sensor.
+- If the substance clumps, consider performing WDT before applying to the sensor.
 - Apply enough of the substance to be measured to the sensor well so that the red LED light can no longer be seen
 - Use a consistent method of tamping the substance before taking a reading
-- After taking a reading, remove the substance with a soft bristle brush, and clean with isopropyl alcohol if needed.
+- After taking a reading, remove the substance with a soft bristled brush, and clean with isopropyl alcohol if needed.
 
 # Calibration Methods
 
@@ -31,7 +31,7 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 - As of April 2023 the current reference substance and target is:
   - Hario V60 unbleached filter paper
   - Cut into 15mm (⅝ inch) discs
-  - 10 discs placed on the sensor
+  - 10 discs placed on the sensor and held in place with light pressure
   - The target reading objective is 182-188 on the display
 
 ## How to calibrate
@@ -64,9 +64,9 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 - Initial results as of April 2023 indicate 300-500 microns as a grind range that generates repeatable readings on the Roast Meter. This may change as more data comes in.
 
 ## Testing
-- Users can spot check a coffee with one test. But for more precision the following more rigorous procedure is recommended
+Users can spot check a coffee with one test. But for more precision the following more rigorous procedure is recommended:
 - Obtain several samples of beans from the coffee to be tested and remove any quakers.
-- The amount of coffee per sample needed to cover the sensor will depend on grinder and grind size, but start with 3-5 grams.
+- The amount of coffee per sample needed to cover the sensor will depend on grinder and grind size, but start with 3-5 grams unground coffee.
 - Grind each sample, apply it to the sensor and tamp.
 - Test each sample several times, brushing the previous sample off with a soft bristled brush between each reading
 - Repeat this process for each sample and average all readings to arrive at a final result.
