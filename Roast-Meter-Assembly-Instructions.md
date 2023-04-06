@@ -2,9 +2,9 @@
 
 ## Getting Started
 
-- Download the source files
 - Get your hardware
 - Print your 3D case
+- Download the software and source files
 
 ## Prerequisites
 
@@ -48,15 +48,17 @@ Assembling the Roast Meter is relatively simple and anyone with a bit of basic t
 
 ### 3D Print the Case
 
-First choose the right 3D print models. The base is the same for both the battery and non-battery model. For the top make sure you choose the model which is correct for your requirements. NOTE: There is no difference in the measurement performance of the battery vs. non-battery version. The only difference is that with the non-battery version you need to power the meter from an external power source, whereas the battery powered version is powered by the built- in LiPo battery cell. If you are not confident at soldering maybe stick to the non-battery version as it is then pretty plug and play.
+First choose the right 3D print models. The base is the same for both the battery and non-battery model. For the top make sure you choose the model which is correct for your requirements. 
 
-(Note; if you're having the case printed, consider getting 2 of them in case you make a mistake.)
+NOTE: There is no difference in the measurement performance of the battery vs. non-battery version. The only difference is that with the non-battery version you need to power the meter from an external power source, whereas the battery powered version is powered by the built- in LiPo battery cell. If you are not confident at soldering maybe stick to the non-battery version as it is then pretty plug and play.
+
+NOTE: If you're having the case printed, consider getting 2 of them in case you make a mistake.
 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20Case.jpg)
 
 ### Cut and test fit glass in the case lid
 
-(*Note: Some have tried using slide cover slips to avoid this step.  But the cover slips are too thin and will break in use.)
+NOTE: Some have tried using slide cover slips to avoid this step.  But the cover slips are too thin and will break in use.
 
 - Take a lab slide and measure 25 mm length and mark with a permanent marker on the glass.
 - Place the glass on a hard surface and place a ruler (Best is metal) on the glass and score a line in the glass with the Stanley/X-Acto knife.
@@ -70,7 +72,7 @@ First choose the right 3D print models. The base is the same for both the batter
 - Place 4 tiny drops of super glue on the 3D printed to, where the glass needs to go.
 - With glue less is more; we are really talking about a tiny drop. Keep the glue ~5mm from the sample port hole in the lid to avoid having it intrude on the glass.
 - Place the glass carefully so that it is tight on the top corner of the chamfer made for the glass, press firmly and wait for glue to cure.
-- Wait for the glue to cure and make sure you clean the glass properly for any residue of glue using isopropyl alcohol.
+- Clean the glass to remove any glue residue using isopropyl alcohol.
 
 ### Assemble electronics
 
@@ -110,13 +112,13 @@ If everything is uploaded correctly, you should see a message on the display to 
 - If you are not including the battery option, your Roast Meter is now ready for use! Simply connect it to a USB-C cable which is attached to a power source (computer, external battery or wall wart).
 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20switch%20and%20battery.jpg)
-(*Note: The cardboard shield's purpose in this photo is to limit light reflection.  It is optional and not required.)
+NOTE: The cardboard shield's purpose in this photo is to limit light reflection.  It is optional and not required.
 
 ### Internal Battery Option
 
-For convenience, an optional rechargeable battery and power switch can be installed in the Roast Meter. When a USB-C cable attached to a power source is connected, it will both power the Roast Meter and charge the battery. This option requires soldering equipment and skills.
+For convenience, an optional rechargeable battery and power switch can be installed in the Roast Meter. When a USB-C cable attached to a power source is connected, it will both power the Roast Meter and charge the battery. This option requires soldering equipment and skills not discussed here.
 
-- Check that the polarity of the LiPo battery you purchased matches the JST connector on the Artemis Thing Plus. If it doesn't you need to swap the leads on the battery connector. **FAILURE TO DO THIS WILL DAMAGE THE ELECTRONICS**.
+- Check that the polarity of the LiPo battery you purchased matches the JST connector on the Artemis Thing Plus. If it doesn't you need to swap the leads on the battery connector. **NOTE: FAILURE TO DO THIS WILL DAMAGE THE ELECTRONICS**.
   - Gently lift the plastic on the battery's JST connector with the Stanley/X-Acto knife just enough to allow you to pull a power lead free. Do this one at a time and be careful because the plastic is easy to break. Swap and insert the leads back into the battery's JST connector until it clicks.
 - Installing the power switch:
   - Cut two strands of wire to 100mm, then strip the ends and tin with solder.
