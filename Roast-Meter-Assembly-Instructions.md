@@ -48,7 +48,7 @@ Assembling the Roast Meter is relatively simple and anyone with a bit of basic t
 
 ### 3D Print the Case
 
-First choose the right 3D print models. The base is the same for both the battery and non-battery model. For the top make sure you choose the model which is correct for your requirements. 
+First choose the right 3D print model by reading the instructions in the /3D Print folder. The base is the same for both the battery and non-battery model. For the top make sure you choose the model which is correct for your requirements. 
 
 NOTE: There is no difference in the measurement performance of the battery vs. non-battery version. The only difference is that with the non-battery version you need to power the meter from an external power source, whereas the battery powered version is powered by the built- in LiPo battery cell. If you are not confident at soldering maybe stick to the non-battery version as it is then pretty plug and play.
 
