@@ -4,15 +4,15 @@
 
 The Roast Meter is an open source, owner-built electrical device.  No warranty for fitness or safety is implied or expressly stated for the Roast Meter.  This includes but is not limited to the software, case design, and all instructions for how to build and use the Roast Meter.  Each person who builds and uses the Roast Meter does so at their own risk.
 
-## Getting Started
+# Getting Started
 
 - Get your hardware
 - Print your 3D case
 - Download the software and source files
 
-## Prerequisites
+# Prerequisites
 
-### Hardware
+## Hardware
 
 - [Artemis Thing Plus](https://www.sparkfun.com/products/15574)
 - [MAX 30101 Sensor](https://www.sparkfun.com/products/16474)
@@ -21,13 +21,13 @@ The Roast Meter is an open source, owner-built electrical device.  No warranty f
 - (1) [100mm QWIIC Cable](https://www.sparkfun.com/products/14427)
 - [USB-C to PC Cable](https://www.sparkfun.com/products/14743)
 
-### Software
+## Software
 
 - [Arduino IDE](https://www.arduino.cc/en/software)
 - [Micro OLED Library](https://github.com/sparkfun/SparkFun_Micro_OLED_Arduino_Library/archive/refs/heads/main.zip)
 - [MAX30101 Library](https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library/archive/refs/heads/master.zip)
 
-### Misc
+## Misc
 
 - [Lab slides, 1mm thick and 25.4 mm wide](https://www.amazon.com/AmScope-BS-72P-100S-22-Pre-Cleaned-Microscope-Coverslips/dp/B00L1S93PS)
 - (4) M3 x 16mm screws
@@ -39,18 +39,18 @@ The Roast Meter is an open source, owner-built electrical device.  No warranty f
   - (2) M2 x 2mm screws
   - Wire for power switch
 
-### Tools
+## Tools
 
 - Stanley/X-Acto knife with new blade to score glass for cutting
 - Ruler and pen
 - Pliers, screwdrivers and other hand tools
 - Soldering iron, solder, and soldering tools (if building battery powered version)
 
-## Installation and Assembly
+# Installation and Assembly
 
 Assembling the Roast Meter is relatively simple and anyone with a bit of basic tinkering skills should be able to make the Roast Meter. The hardest part is probably cutting the glass, but since you have most likely bought an ample amount then you can afford to break some.
 
-### 3D Print the Case
+## 3D Print the Case
 
 First choose the right 3D print model by reading the instructions in the /3D Print folder. The base is the same for both the battery and non-battery model. For the top make sure you choose the model which is correct for your requirements. 
 
@@ -60,7 +60,7 @@ NOTE: If you're having the case printed, consider getting 2 of them in case you 
 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20Case.jpg)
 
-### Cut and test fit glass in the case lid
+## Cut and test fit glass in the case lid
 
 NOTE: Some have tried using slide cover slips to avoid this step.  But the cover slips are too thin and will break in use.
 
@@ -71,20 +71,20 @@ NOTE: Some have tried using slide cover slips to avoid this step.  But the cover
 
 <img src="https://github.com/juztins-lab/roast-meter/blob/main/assets/Cut%20Glass.jpg" width=50% height=50%>
 
-### Glue the glass into the case lid
+## Glue the glass into the case lid
 
 - Place 4 tiny drops of super glue on the 3D printed to, where the glass needs to go.
 - With glue less is more; we are really talking about a tiny drop. Keep the glue ~5mm from the sample port hole in the lid to avoid having it intrude on the glass.
 - Place the glass carefully so that it is tight on the top corner of the chamfer made for the glass, press firmly and wait for glue to cure.
 - Clean the glass to remove any glue residue using isopropyl alcohol.
 
-### Assemble electronics
+## Assemble electronics
 
 It's a good idea to connect the electronic components together and test them before installing in the 3D case. The order of the sensor and display components do not matter as they use an I2C bus. Once the components are connected using the QWIIC cables, then connect a USB-C cable to your computer. You should see a power light on the Artemis Thing Plus board.
 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/Assemble%20and%20Load%20Code.jpg)
 
-### Installing computer software and uploading code to the Artemis Thing Plus
+## Installing computer software and uploading code to the Artemis Thing Plus
 
 The Artemis Thing Plus supports the Arduino standard. Refer to the Arduino and Sparkfun websites for detailed instructions or updates.
 
@@ -97,18 +97,18 @@ The Artemis Thing Plus supports the Arduino standard. Refer to the Arduino and S
   - Select the COM port on your computer where USB-C cable from the electronics is connected too. From the IDE, select Tools/Port and pick the COM port the USB-C cable going to the electronics is inserted into.
 - From the IDE, select Sketch/Verify to compile the software. If all went well, select Sketch/Upload to send the compiled code to the Artemis Thing Plus.
 
-### Test the software
+## Test the software
 
 If everything is uploaded correctly, you should see a message on the display to install a sample. Wave your finger or a small piece of paper over the sensor and you should see a number on the display. Now you're ready to install in the case.
 
-### Install electronics in 3D printed lid
+## Install electronics in 3D printed lid
 
 - Connect the MAX 30101 sensor and Micro OLED display using the 50mm QWIIC cable.
 - Use M3 x 4mm screws to install the components as shown. Tighten the screws gently.
 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20Lid%20CLose%20up.jpg)
 
-### Install electronics in 3D printed base and attach lid
+## Install electronics in 3D printed base and attach lid
 
 - Connect the Micro OLED display to the Artemis Thing Plus using the 100mm QWIIC cable.
 - Use M3 x 4mm screws to install Artemis Thing Plus as shown. Tighten the screws gently.
@@ -118,7 +118,7 @@ If everything is uploaded correctly, you should see a message on the display to 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20switch%20and%20battery.jpg)
 NOTE: The cardboard shield's purpose in this photo is to limit light reflection.  It is optional and not required.
 
-### Internal Battery Option
+## Internal Battery Option
 
 For convenience, an optional rechargeable battery and power switch can be installed in the Roast Meter. When a USB-C cable attached to a power source is connected, it will both power the Roast Meter and charge the battery. This option requires soldering equipment and skills not discussed here.
 
