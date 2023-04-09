@@ -62,7 +62,7 @@ NOTE: If you're having the case printed, consider getting 2 of them in case you 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20Case.jpg)
 
 ## Cut and test fit glass in the case lid
-**CAUTION**: Wear gloves and eye protection for this step to avoid injury.
+**CAUTION**: Wear gloves and eye protection for this step to reduce risk of injury.
 
 NOTE: Some have tried using slide cover slips to avoid this step.  But the cover slips are too thin and will break in use.
 
