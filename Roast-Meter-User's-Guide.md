@@ -16,7 +16,7 @@
 ## Limitations
 
 - The Roast Meter is not designed to replace a calibrated reference meter, such as a LightTells, Agtron or Roastrite.  While the Roast Meter achieves good alignment with reference meters, it is not intended to be used in applications requiring this.  No guarantee is made for the accuracy of the readings from the Roast Meter.
-- The Roast Meter is an open source, owner-built electrical device.  No warranty for fitness or safety is implied or expressly stated for the Roast Meter.  This extends to the software, case design, and all instructions for how to build and use the Roast Meter.  Each person who builds and uses the Roast Meter does so at their own risk.
+- The Roast Meter is an open source, owner-built electrical device.  No warranty for fitness or safety is implied or expressly stated for the Roast Meter.  This includes but is not limited to the software, case design, and all instructions for how to build and use the Roast Meter.  Each person who builds and uses the Roast Meter does so at their own risk.
 
 # General Usage Instructions
 
