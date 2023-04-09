@@ -10,7 +10,7 @@
 
 ## Intended use of Roast Meter
 
-- The Roast Meter is intended to be used by coffee roasters and coffee consumers to evaluate and improve the coffee they drink.
+- The Roast Meter is intended to be used by coffee roasters and coffee consumers to evaluate the color of their coffee for quality purposes.
 - The Roast Meter replaces the use of roast color cards and out-dated roast descriptors with something more quantifiable that can be shared with others.
 
 ## Limitations
