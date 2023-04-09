@@ -88,8 +88,8 @@ As an example, for each coffee to be tested remove (3) separate samples of 5gr e
 - Report bugs and enhancement requests using GitHub
 
 # References
-1) Luther, M. (2023, March 5). artisan blog: Understanding Roast Color. Artisan Blog. Retrieved April 9, 2023, from [https://artisan-roasterscope.blogspot.com/2023/03/understanding-roast-color.html](https://artisan-roasterscope.blogspot.com/2023/03/understanding-roast-color.html)
-2) Münchow, M. (n.d.). Variation analysis of roast colour measurement – CoffeeMind. Retrieved April 9, 2023, from [https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/](https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/)
+1) Luther, M. (2023, March 5). Artisan blog: Understanding Roast Color. Artisan Blog. Retrieved April 9, 2023, from [https://artisan-roasterscope.blogspot.com/2023/03/understanding-roast-color.html](https://artisan-roasterscope.blogspot.com/2023/03/understanding-roast-color.html)
+2) Münchow, M. (n.d.). Variation analysis of roast colour measurement. CoffeeMind. Retrieved April 9, 2023, from [https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/](https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/)
 
 ‌
 Rev. 1.0 3
