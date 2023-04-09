@@ -80,7 +80,7 @@ Users can spot check a coffee with one test. But for more precision the followin
 - Brush the sample off with a soft bristled brush between each reading.
 - Repeat this process for each sample and average all readings to arrive at a final result.
 
-As an example, for each coffee to be tested remove (3) separate samples of 5gr each and put into cups.  Grind a sample and apply to the Roast Meter and take a reading.  Remove the sample back into it's cup and repeat the reading a total of 3 times.  Discard this sample and move to the next one, and repeat.  This example results in 9 total readings taken for one coffee.
+As an example, for each coffee to be tested remove (3) separate samples of 5gr each and put into cups.  Grind a sample and apply to the Roast Meter and take a reading.  Remove the sample back into its cup, reapply and repeat the reading a total of 3 times.  Discard this sample and move to the next one, and repeat.  This example results in 9 total readings taken for one coffee.
 
 # Troubleshooting
 - Questions about the Roast Meter can be addressed on the Discord channel.
