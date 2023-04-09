@@ -6,12 +6,17 @@
 # Introduction
 ## Why measure roast color?
 
- Roast color correlates to coffee taste, and along with other data provides a way to corroborate the quality of a coffee.
+  Roast color correlates to coffee taste, and along with other data provides a way to corroborate the quality of a coffee.
 
 ## Intended use of Roast Meter
 
 - The Roast Meter is intended to be used by coffee roasters and coffee consumers to evaluate and improve the coffee they drink.
 - The Roast Meter replaces the use of roast color cards and out-dated roast descriptors with something more quantifiable that can be shared with others.
+
+## Limitations
+
+- The Roast Meter is not designed to replace a calibrated reference meter, such as a LightTells, Agtron or Roastrite.  While the Roast Meter achieves good alignment with reference meters, it is not intended to be used in applications requiring this.  No guarantee is made for the accuracy of the readings from the Roast Meter.
+- The Roast Meter is an open source, owner-built electrical device.  No warranty for fitness or safety is implied or expressly stated for the Roast Meter.  Each person who builds and uses the Roast Meter does so at their own risk.
 
 # General Usage Instructions
 
@@ -56,27 +61,34 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 - For roasters, it is recommended you test within 1-2 hours after roasting.
 
 ## Grinders and grind range
+Consistent grinding to an appropriate paricle size is very important.  There can be a difference of 20-25+ Agtron for a coffee simply by using different grinder settings on the same grinder.
+
 - The Roast Meter reads reflected light from tamped coffee placed on the sensor glass.
 - The grind of a single coffee may cause different Roast Meter readings. There are multiple factors which can cause this:
   - Different grinder burr sets create different particle size distributions, which may lead to different results even if using the same micron size setting
   - Coffee origins, roast levels, and age of roast may influence resulting grind sizes and particle distributions within the same burr set.
 - When precise results are needed, sieve ground coffee before measuring. Sieving also helps remove chaff that may affect readings.
-- Initial results as of April 2023 indicate 300-500 microns as a grind range that generates repeatable readings on the Roast Meter. This may change as more data comes in.
+- Initial results as of April 2023 indicate 300-500 microns as a grind range that generates repeatable readings on the Roast Meter. This may change as more data comes in.  
+- For those that lack sieves or other grind size measuring equipment, grind to a Turkish grind, or as fine as possible and use that setting consistently.
 
 ## Testing
 Users can spot check a coffee with one test. But for more precision the following more rigorous procedure is recommended:
-- Obtain several samples of beans from the coffee to be tested and remove any quakers.
+- Obtain several samples of beans from the bag or roast of the coffee to be tested and remove any quakers.
 - The amount of coffee per sample needed to cover the sensor will depend on grinder and grind size, but start with 3-5 grams unground coffee.
-- Grind each sample, apply it to the sensor and tamp.
-- Test each sample several times, brushing the previous sample off with a soft bristled brush between each reading
+- Grind each sample, apply it to the sensor and tamp.  Take an Agtron reading from the display on the Roast Meter.
+- For each sample remove and reapply the coffee to the Roast Meter several times.  The purpose is to ensure each sample gives the same reading when applied more than once.
+- Brush the sample off with a soft bristled brush between each reading.
 - Repeat this process for each sample and average all readings to arrive at a final result.
+
+As an example, for each coffee to be tested remove (3) separate samples of 5gr each and put into cups.  Grind a sample and apply to the Roast Meter and take a reading.  Remove the sample back into it's cup and repeat the reading a total of 3 times.  Discard this sample and move to the next one, and repeat.  This example results in 9 total readings taken for one coffee.
 
 # Troubleshooting
 - Questions about the Roast Meter can be addressed on the Discord channel.
 - Report bugs and enhancement requests using GitHub
 
 # References
-- [https://artisan-roasterscope.blogspot.com/2023/03/understanding-roast-color.html](https://artisan-roasterscope.blogspot.com/2023/03/understanding-roast-color.html)
-- [https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/](https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/)
+1) Marko. (2023, March 5). artisan blog: Understanding Roast Color. Artisan Blog. Retrieved April 9, 2023, from [https://artisan-roasterscope.blogspot.com/2023/03/understanding-roast-color.html]()
+2) Münchow, M. (n.d.). Variation analysis of roast colour measurement – CoffeeMind. Retrieved April 9, 2023, from [https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/]()
 
+‌
 Rev. 1.0 3
