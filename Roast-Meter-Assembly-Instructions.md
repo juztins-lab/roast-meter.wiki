@@ -61,7 +61,7 @@ NOTE: If you're having the case printed, consider getting 2 of them in case you 
 ![](https://github.com/juztins-lab/roast-meter/blob/main/assets/RM%20Case.jpg)
 
 ## Cut and test fit glass in the case lid
-Wear gloves and eye protection for this step to avoid injury.
+CAUTION: Wear gloves and eye protection for this step to avoid injury.
 
 NOTE: Some have tried using slide cover slips to avoid this step.  But the cover slips are too thin and will break in use.
 
@@ -123,7 +123,7 @@ NOTE: The cardboard shield's purpose in this photo is to limit light reflection.
 
 For convenience, an optional rechargeable battery and power switch can be installed in the Roast Meter. When a USB-C cable attached to a power source is connected, it will both power the Roast Meter and charge the battery. This option requires soldering equipment and skills not discussed here.
 
-- Check that the polarity of the LiPo battery you purchased matches the JST connector on the Artemis Thing Plus. If it doesn't you need to swap the leads on the battery connector. **NOTE: FAILURE TO DO THIS WILL DAMAGE THE ELECTRONICS**.
+- Check that the polarity of the LiPo battery you purchased matches the JST connector on the Artemis Thing Plus. If it doesn't you need to swap the leads on the battery connector. **CAUTION: FAILURE TO DO THIS WILL DAMAGE THE ELECTRONICS**.
   - Gently lift the plastic on the battery's JST connector with the Stanley/X-Acto knife just enough to allow you to pull a power lead free. Do this one at a time and be careful because the plastic is easy to break. Swap and insert the leads back into the battery's JST connector until it clicks.
 - Installing the power switch:
   - Cut two strands of wire to 100mm, then strip the ends and tin with solder.
