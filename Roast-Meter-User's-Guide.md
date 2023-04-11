@@ -35,8 +35,8 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 ## Reference Sources
 - Efforts are underway to find consistent, inexpensive and globally available reference substances for the Roast Meter.
 - As of April 2023 the current reference substance and target is:
-  - Hario V60 unbleached filter paper
-  - Cut into 16mm (⅝ inch) discs
+  - Hario V60 untabbed natural (unbleached) filter paper
+  - Cut into 16mm (⅝ inch) discs from a single layer of the filter paper
   - 10 discs placed on the sensor and held in place with light pressure
   - The target reading objective is 182-188 on the display
 
