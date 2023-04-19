@@ -93,7 +93,7 @@ The Artemis Thing Plus supports the Arduino standard. Refer to the Arduino and S
 - Install the Arduino IDE software you downloaded onto your computer using this [guide](https://learn.sparkfun.com/tutorials/installing-arduino-ide)
 - Copy the [roast_meter.ino](https://github.com/juztins-lab/roast-meter/blob/main/src/roast_meter.ino) source code file to your computer and open it in the Arduino IDE.
 - Install the Board Manager in the IDE using this [guide](https://learn.sparkfun.com/tutorials/artemis-development-with-arduino?_ga=2.2886777.830565863.1676798314-1161989038.1673857417)
-- Install the Micro OLED and MAX3101 libraries (ZIP file) you downloaded using this [guide](https://learn.sparkfun.com/tutorials/installing-an-arduino-library)
+- Install the Micro OLED and MAX30101 libraries (ZIP file) you downloaded using this [guide](https://learn.sparkfun.com/tutorials/installing-an-arduino-library)
 - Connect to the electronics from within the IDE as follows:
   - From the IDE, select Tools/Board/Sparkfun Apollo 3 boards and choose the "Artemis Thing Plus"
   - Select the COM port on your computer where USB-C cable from the electronics is connected too. From the IDE, select Tools/Port and pick the COM port the USB-C cable going to the electronics is inserted into.
