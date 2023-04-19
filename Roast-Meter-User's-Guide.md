@@ -34,7 +34,12 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 
 ## Reference Sources
 - Efforts are underway to find consistent, inexpensive and globally available reference substances for the Roast Meter.
-- As of April 2023 the current reference substance and target is:
+- As of April 2023, an additional reference substance is:
+  - Sodium bicarbonate (e.g. baking soda)
+  - This is being experimented with due to inconsistencies found in using Hario papers
+  - Apply a heaping amount to the sensor so that little red light shows through
+  - The target reading objective is around 230 on the display
+- As of March 2023 the current reference substance and target is:
   - Hario V60 untabbed natural (unbleached) filter paper
   - Cut into 16mm (⅝ inch) discs from a single layer of the filter paper
   - 10 discs placed on the sensor and held in place with light pressure
