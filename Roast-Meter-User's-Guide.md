@@ -12,12 +12,14 @@ The Roast Meter is an open source, owner-built electrical device.  No warranty f
 
 ## Intended use of Roast Meter
 
-- The Roast Meter is intended to be used by coffee roasters and coffee consumers to evaluate the color of their coffee for quality purposes.
+- The Roast Meter is intended to be used by casual coffee roasters and coffee consumers to evaluate the color of their coffee for quality purposes.
 - The Roast Meter replaces the use of roast color cards and out-dated roast descriptors with something more quantifiable that can be shared with others.
 
 ## Limitations
 
-- The Roast Meter is not designed to replace a calibrated reference meter, such as a LightTells, Agtron or Roastrite.  While the Roast Meter achieves good alignment with reference meters, it is not intended to be used in applications requiring this.  No guarantee is made for the accuracy of the readings from the Roast Meter.
+- While the Roast Meter achieves good alignment with reference meters, it is not intended for use in applications requiring high accuracy and precision, such as in a commercial environment.  
+- The Roast Meter is not designed to replace a calibrated reference meter, such as a LightTells, Agtron or Roastrite.- 
+- No guarantee is made for the accuracy of the readings from the Roast Meter against reference standards.
 
 # General Usage Instructions
 
