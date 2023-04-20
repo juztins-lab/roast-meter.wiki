@@ -87,7 +87,7 @@ Consistent grinding to an appropriate paricle size is very important.  There can
 Users can spot check a coffee with one test. But for more precision the following more rigorous procedure is recommended:
 - Obtain several samples of beans from the bag or roast of the coffee to be tested and remove any quakers.
 - The amount of coffee per sample needed to cover the sensor will depend on grinder and grind size, but start with 3-5 grams unground coffee.
-- Grind each sample, apply it to the sensor and tamp.  Take an Agtron reading from the display on the Roast Meter.
+- Grind each sample, apply it to the sensor and tamp.  Record the Agtron reading on the Roast Meter display.
 - For each sample remove and reapply the coffee to the Roast Meter several times.  The purpose is to ensure each sample gives the same reading when applied more than once.
 - Brush the sample off with a soft bristled brush between each reading.
 - Repeat this process for each sample and average all readings to arrive at a final result.
