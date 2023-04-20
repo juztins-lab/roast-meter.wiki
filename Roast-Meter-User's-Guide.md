@@ -81,7 +81,7 @@ Consistent grinding to an appropriate paricle size is very important.  There can
   - Coffee origins, roast levels, and age of roast may influence resulting grind sizes and particle distributions within the same burr set.
 - When precise results are needed, sieve ground coffee before measuring. Sieving also helps remove chaff that may affect readings.
 - Initial results as of April 2023 indicate grind sizes of <500 microns generate repeatable readings on the Roast Meter. This may change as more data comes in.  
-- For those that lack sieves or other grind size measuring equipment, grind to as fine a grind as possible and use that setting consistently. (e.g. fine espresso or Turkish grind level)
+- For those that lack sieves or other grind size measuring equipment, grind to as fine a grind as possible and use that setting consistently. (e.g. fine espresso or Turkish grind level). But, do not grind so fine that you start getting clumps.
 
 ## Testing
 Users can spot check a coffee with one test. But for more precision the following more rigorous procedure is recommended:
