@@ -38,7 +38,7 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 - After taking a reading, remove the substance with a soft bristled brush, and clean with isopropyl alcohol if needed.
 
 # Calibration
-Ideally, calibration of each Roast Meter would be done using reference meters and substances.  But since it is an open source and owner-built device this is not possible.  So calibration is instead achieved by proxy using commonly available reference substances and reference range targets for those substances.  These targets were derived from initial testing with the CM100 and are updated using crowdsourced data from users.
+Ideally, calibration of each Roast Meter would be done against reference meters and substances.  But since it is an open source and owner-built device this is not possible.  So, calibration is instead achieved by proxy using commonly available reference substances and reference range targets for those substances.  These targets were derived from initial testing with the CM100 and are updated using crowdsourced data from users.
 
 ## Reference Sources
 - Efforts are underway to find consistent, inexpensive and globally available reference substances for the Roast Meter.
