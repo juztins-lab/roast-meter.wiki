@@ -20,7 +20,7 @@ The Roast Meter is an open source, owner-built electrical device.  No warranty f
 - No guarantee is made for the accuracy of the readings from the Roast Meter against reference standards.
 
 ## Agtron Gourmet Formula
-The formula used in the Roast Meter to generate an Agtron Gourmet scale reading was created by testing many coffee samples using a number of Roast Meters and a Lighttells CM100 reference meter.  Roasts from 50-130 Agtron on the CM100 were tested when creating the formula.  A fine grind at 70 microns burr spacing on Lagom P64 with MP burrs was used in the sample measurements across all the Roast Meters and the CM100 used in the testing.  
+The formula used in the Roast Meter to generate an Agtron Gourmet scale reading was created by testing many coffee samples using a number of Roast Meters and a Lighttells CM100 reference meter.  Roasts from 50-130 Agtron on the CM100 were tested when creating the formula.  A fine grind at 70 microns burr spacing on a Lagom P64 with MP burrs was used in the sample measurements across all the Roast Meters and the CM100 used in the testing.  
 
 *Note: the Roast Meter itself requires a fine grind for precision due to the limitations of the sensor hardware.  Also note the CM100 manual doesn't specify a grind size to be used for that meter.  Thus, the Agtron Gourmet formula used in the Roast Meter does not claim to follow the SCA Agtron Gourmet sample preparation standard, and it doesn't claim to provide completely accurate Agtron Gourmet readings.
 
