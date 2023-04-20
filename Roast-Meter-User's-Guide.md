@@ -70,7 +70,7 @@ Ideally, calibration of each Roast Meter would be done against reference meters 
 
 ## Coffees
 - The color will change with the age of a roast. When possible, try to measure a coffee at the same age.
-- For roasters, general best practices are to test within 1-2 hours after roasting.
+- For roasters, general best practices are to test within 1-2 hours after roasting.  Try to measure at consistent post-roast times.
 
 ## Grinders and grind range
 Consistent grinding to an appropriate paricle size is very important.  There can be a difference of 20-25+ Agtron for a coffee simply by using different grinder settings on the same grinder.
