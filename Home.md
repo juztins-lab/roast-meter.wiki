@@ -15,3 +15,7 @@ Here's why I did this:
 ## A Note on Skills Needed to Complete this Project
 
 A lot of effort has been made to make assembling the Roast Meter as easy as possible.  But it does require some skill at electronics assembly and uploading software to the Roast Meter.  This Wiki contains links to the information needed so it can be completed by less experienced persons, but plan to spend a fair amount of time learning first.
+
+# CAUTION
+
+The Roast Meter is an open source, owner-built electrical device.  No warranty for fitness or safety is implied or expressly stated for the Roast Meter.  This includes but is not limited to the software, case design, and all instructions for how to build and use the Roast Meter.  Each person who builds and uses the Roast Meter does so at their own risk.
