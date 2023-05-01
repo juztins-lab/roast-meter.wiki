@@ -80,8 +80,6 @@ NOTE: Some have tried using slide cover slips to avoid this step.  But the cover
 
 It's a good idea to connect the electronic components together and test them before installing in the 3D case. The order of the sensor and display components do not matter as they use an I2C bus. Once the components are connected using the QWIIC cables, then connect a USB-C cable to your computer. You should see a power light on the Artemis Thing Plus board.
 
-![](https://github.com/juztins-lab/roast-meter/blob/main/assets/Assemble%20and%20Load%20Code.jpg)
-
 ## Installing computer software and uploading code to the Artemis Thing Plus
 
 The Artemis Thing Plus supports the Arduino standard. Refer to the Arduino and Sparkfun websites for detailed instructions or updates.
@@ -98,6 +96,8 @@ The Artemis Thing Plus supports the Arduino standard. Refer to the Arduino and S
 ## Test the software
 
 If everything is uploaded correctly, you should see a message on the display to install a sample. Wave your finger or a small piece of paper over the sensor and you should see a number on the display. Now you're ready to install in the case.
+
+![](https://github.com/juztins-lab/roast-meter/blob/main/assets/Assemble%20and%20Load%20Code.jpg)
 
 ## Install electronics in 3D printed lid
 
