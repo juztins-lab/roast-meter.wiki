@@ -71,7 +71,7 @@ NOTE: Some have tried using slide cover slips to avoid this step.  But the cover
 
 ## Glue the glass into the case lid
 
-- Place 4 tiny drops of super glue on the 3D printed to, where the glass needs to go.
+- Place 4 tiny drops of super glue, or other suitable adhesive, on the 3D printed top, where the glass needs to go.
 - With glue less is more; we are really talking about a tiny drop. Keep the glue ~5mm from the sample port hole in the lid to avoid having it intrude on the glass.
 - Place the glass carefully so that it is tight on the top corner of the chamfer made for the glass, press firmly and wait for glue to cure.
 - Clean the glass to remove any glue residue using isopropyl alcohol.
