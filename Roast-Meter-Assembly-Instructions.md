@@ -14,7 +14,7 @@
 - [Artemis Thing Plus](https://www.sparkfun.com/products/15574)
 - [MAX 30101 Sensor](https://www.sparkfun.com/products/16474)
 - [Micro OLED - Old Partnumber](https://www.sparkfun.com/products/14532)
-- [OR Micro OLED - New Partnumber] (https://www.sparkfun.com/products/22495)
+- [OR Micro OLED - New Partnumber](https://www.sparkfun.com/products/22495)
 - (1) [50mm QWIIC Cable](https://www.sparkfun.com/products/14426)
 - (1) [100mm QWIIC Cable](https://www.sparkfun.com/products/14427)
 - [USB-C to PC Cable](https://www.sparkfun.com/products/14743)
