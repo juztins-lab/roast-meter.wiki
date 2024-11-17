@@ -28,6 +28,7 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 - Use it at room temperature with room temperature substances.
 - If the sensor glass is dirty, clean with isopropyl alcohol.
 - If the substance clumps, consider performing WDT before applying to the sensor.
+- Apply enough ground coffee over the sensor so that the 3d printed circle divot is fully covered
 - Use a consistent method of tamping the substance before taking a reading
 - After taking a reading, remove the substance with a soft bristled brush, and clean with isopropyl alcohol if needed.
 
@@ -39,6 +40,7 @@ Ideally, calibration of each Roast Meter would be done against reference meters 
 - As of April 2023, an additional reference substance is:
   - Sodium bicarbonate (e.g. baking soda)
   - This is being experimented with due to inconsistencies found in using Hario papers
+  - Apply a heaping teaspoon over the sensor (aprox. 5-7g)
   - The target reading objective is around 230 on the display
 - As of March 2023 the current reference substance and target is:
   - Hario V60 untabbed natural (unbleached) filter paper
