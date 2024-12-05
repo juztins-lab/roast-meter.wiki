@@ -15,6 +15,7 @@
 - While the Roast Meter achieves good alignment with reference meters, it is not intended for use in applications requiring high accuracy and precision, such as in a commercial environment.  
 - The Roast Meter is not designed to replace a calibrated reference meter, such as a LightTells, Agtron or Roastrite.
 - No guarantee is made for the accuracy of the readings from the Roast Meter against reference standards.
+- The Roast Meter uses off-the-shelf hardware from Sparkfun Electronics similar to that used in the defunct Espresso Vision roast color meter. The software and case are open source and were developed independently from the Espresso Vision. And no attempt was made to emulate the readings from the Espresso Vision.
 
 ## Agtron Gourmet Formula
 The formula used in the Roast Meter to generate an Agtron Gourmet scale reading was created by testing many coffee samples using a number of Roast Meters and a Lighttells CM100 reference meter.  Roasts from 50-130 Agtron on the CM100 were tested when creating the formula.  A fine grind at 70 microns burr spacing on a Lagom P64 with MP burrs was used in the sample measurements across all the Roast Meters and the CM100 used in the testing.  
