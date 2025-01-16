@@ -22,6 +22,9 @@ The formula used in the Roast Meter to generate a reading was created by testing
 
 *Note: the Roast Meter requires a fine grind for precision due to the limitations of the sensor hardware.  Also note the CM100 manual doesn't specify a grind size to be used for that meter.  So, the formula used in the Roast Meter does not claim to generate SCA Agtron Gourmet readings due to lack of a defined sample preparation method within the SCA standard.
 
+Additional commentary:
+_The only way to share roast color info with others is to say, "I got a reading of X with meter Y using the preparation method Z".  It doesn't matter whose meter you use. Lighttells, Agtron, DIY, etc. None of them meet some independent unit of measure standard.  Why? Because they measure reflectance of coffee, which means for any standard the coffee has to be prepared, ground, sized the same way so a reading generates the same result in the same lighting at the same distance regardless of the meter.  But none of these vendors publish or agree on what this should be. So they pick a prep method that allows repeatability with their hardware and then compare a reading they consider to be X on some (arbitrary) scale with other vendors X readings and after tweaking call themselves compliant with the "standard".  Because Agtron is one of the granddaddy's of color meters, everyone uses their scale. But all this doesn't mean a reading on vendor A's meter will be exactly the same as vendor B's when using the same coffee. Let alone that the coffee really is that color._
+
 # General Usage Instructions
 
 Regardless of whether you are calibrating or taking measurements, please follow these general guidelines when using the Roast Meter:
