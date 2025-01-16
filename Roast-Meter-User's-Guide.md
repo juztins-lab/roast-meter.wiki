@@ -40,7 +40,7 @@ Ideally, calibration of each Roast Meter would be done against reference meters 
 - Efforts are underway to find consistent, inexpensive and globally available reference substances for the Roast Meter.
 - As of April 2023, an additional reference substance is:
   - Sodium bicarbonate (e.g. baking soda)
-  - This is being experimented with due to inconsistencies found in using Hario papers
+  - This is being used due to inconsistencies found in using Hario papers
   - Apply a heaping teaspoon over the sensor (aprox. 5-7g)
   - The target reading objective is around 230 on the display
 - As of March 2023 the current reference substance and target is:
