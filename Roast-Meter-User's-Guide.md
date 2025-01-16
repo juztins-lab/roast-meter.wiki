@@ -20,7 +20,7 @@
 ## Agtron Gourmet Formula
 The formula used in the Roast Meter to generate a reading was created by testing many coffee samples using a number of Roast Meters and Lighttells CM100 reference meters.  Roasts from 50-130 Agtron on the CM100 were tested when creating the formula.  A fine grind at 70 microns burr spacing on a Lagom P64 with MP burrs was used in the sample measurements across all the Roast Meters and the CM100's used in the testing.  
 
-*Note: the Roast Meter itself requires a fine grind for precision due to the limitations of the sensor hardware.  Also note the CM100 manual doesn't specify a grind size to be used for that meter.  Thus, the Agtron Gourmet formula used in the Roast Meter does not claim to follow the SCA Agtron Gourmet sample preparation standard, and it doesn't claim to provide accurate Agtron Gourmet readings.
+*Note: the Roast Meter itself requires a fine grind for precision due to the limitations of the sensor hardware.  Also note the CM100 manual doesn't specify a grind size to be used for that meter.  Thus, the formula used in the Roast Meter does not claim to follow the SCA Agtron Gourmet sample preparation standard, and it doesn't claim to provide accurate Agtron Gourmet readings.
 
 # General Usage Instructions
 
@@ -71,7 +71,7 @@ Ideally, calibration of each Roast Meter would be done against reference meters 
 - For roasters, general best practices are to test within 1-2 hours after roasting.  Try to measure at consistent post-roast times.
 
 ## Grinders and grind range
-Consistent grinding to an appropriate paricle size is very important.  There can be a difference of 20-25+ Agtron for a coffee simply by using different grinder settings on the same grinder.
+Consistent grinding to an appropriate particle size is very important.  There can be a reading difference of 20-25+ for a coffee simply by using different grinder settings on the same grinder.
 
 - The Roast Meter reads reflected light from tamped coffee placed on the sensor glass.
 - The grind of a single coffee may cause different Roast Meter readings. There are multiple factors which can cause this:
@@ -86,12 +86,12 @@ Users can spot check a coffee with one test. But for more precision the followin
 - First, see General Usage Instructions
 - Obtain several samples of beans from the bag or roast of the coffee to be tested and remove any quakers.
 - The amount of coffee per sample needed to cover the sensor will depend on grinder and grind size, but start with 3-5 grams unground coffee.
-- Grind each sample, apply it to the sensor and tamp.  Record the Agtron reading on the Roast Meter display.
+- Grind each sample, apply it to the sensor and tamp.  Record the reading on the Roast Meter display.
 - For each sample remove and reapply the coffee to the Roast Meter several times.  The purpose is to ensure each sample gives the same reading when applied more than once.
 - Brush the sample off with a soft bristled brush between each reading.
 - Repeat this process for each sample and average all readings to arrive at a final result.
 
-As an example, for each coffee to be tested remove (3) separate samples of 5gr each and put into cups.  Grind a sample and apply to the Roast Meter and take a reading.  Remove the sample back into its cup, reapply and repeat the reading a total of 3 times.  Discard this sample and move to the next one, and repeat.  This example results in an average Agtron from 9 readings taken for one coffee.
+As an example, for each coffee to be tested remove (3) separate samples of 5gr each and put into cups.  Grind a sample and apply to the Roast Meter and take a reading.  Remove the sample back into its cup, reapply and repeat the reading a total of 3 times.  Discard this sample and move to the next one, and repeat.  This example results in an average from 9 readings taken for one coffee.
 
 # Troubleshooting
 - Questions about the Roast Meter can be addressed on the Discord channel.
