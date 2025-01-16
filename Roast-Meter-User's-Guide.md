@@ -8,7 +8,7 @@
 ## Intended use of Roast Meter
 
 - The Roast Meter is intended to be used by casual coffee roasters and coffee consumers to evaluate the color of their coffee for quality purposes.
-- The Roast Meter replaces the use of roast color cards and out-dated roast descriptors with something more quantifiable that can be shared with others.
+- The Roast Meter replaces the use of roast color cards and out-dated roast descriptors with something a bit more quantifiable that can be shared with others.
 
 ## Limitations
 
@@ -18,9 +18,9 @@
 - The Roast Meter uses off-the-shelf hardware from Sparkfun Electronics similar to that used in the defunct Espresso Vision roast color meter. The software and case are open source and were developed independently from the Espresso Vision. And no attempt was made to emulate the readings from the Espresso Vision.
 
 ## Agtron Gourmet Formula
-The formula used in the Roast Meter to generate an Agtron Gourmet scale reading was created by testing many coffee samples using a number of Roast Meters and a Lighttells CM100 reference meter.  Roasts from 50-130 Agtron on the CM100 were tested when creating the formula.  A fine grind at 70 microns burr spacing on a Lagom P64 with MP burrs was used in the sample measurements across all the Roast Meters and the CM100 used in the testing.  
+The formula used in the Roast Meter to generate a reading was created by testing many coffee samples using a number of Roast Meters and Lighttells CM100 reference meters.  Roasts from 50-130 Agtron on the CM100 were tested when creating the formula.  A fine grind at 70 microns burr spacing on a Lagom P64 with MP burrs was used in the sample measurements across all the Roast Meters and the CM100's used in the testing.  
 
-*Note: the Roast Meter itself requires a fine grind for precision due to the limitations of the sensor hardware.  Also note the CM100 manual doesn't specify a grind size to be used for that meter.  Thus, the Agtron Gourmet formula used in the Roast Meter does not claim to follow the SCA Agtron Gourmet sample preparation standard, and it doesn't claim to provide completely accurate Agtron Gourmet readings.
+*Note: the Roast Meter itself requires a fine grind for precision due to the limitations of the sensor hardware.  Also note the CM100 manual doesn't specify a grind size to be used for that meter.  Thus, the Agtron Gourmet formula used in the Roast Meter does not claim to follow the SCA Agtron Gourmet sample preparation standard, and it doesn't claim to provide accurate Agtron Gourmet readings.
 
 # General Usage Instructions
 
