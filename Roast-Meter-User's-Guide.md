@@ -41,13 +41,13 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 Ideally, calibration of each Roast Meter would be done against reference meters and substances.  But since it is an open source and owner-built device this is not possible.  So, calibration is instead achieved by proxy using commonly available reference substances and reference range targets for those substances.  These targets were derived from initial testing with the CM100 and are updated using crowdsourced data from users.
 
 ## Reference Sources
-- Efforts are underway to find consistent, inexpensive and globally available reference substances for the Roast Meter.
-- As of April 2023, an additional reference substance is:
+- The goals for calibration reference sources are that they're consistent, inexpensive, and globally available.
+- As of April 2023, the recommended reference substance is:
   - Sodium bicarbonate (e.g. baking soda)
-  - This is being used due to inconsistencies found in using Hario papers
+  - This is being used due to inconsistencies found in Hario papers
   - Apply a heaping teaspoon over the sensor (aprox. 5-7g)
   - The target reading objective is around 230 on the display
-- As of March 2023 the current reference substance and target is:
+- Up until March 2023 the reference substance and target was:
   - Hario V60 untabbed natural (unbleached) filter paper
   - Cut into 16mm (⅝ inch) discs from a single layer of the filter paper
   - 10 discs placed on the sensor and held in place with light pressure
