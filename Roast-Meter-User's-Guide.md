@@ -41,13 +41,13 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 Ideally, calibration of each Roast Meter would be done against reference meters and substances.  But since it is an open source and owner-built device this is not possible.  So, calibration is instead achieved by proxy using commonly available reference substances and reference range targets for those substances.  These targets were derived from initial testing with the CM100 and are updated using crowdsourced data from users.
 
 ## Reference Sources
-- Since each user builds their own Roast Meter, there is no way for them to calibrate against the exact same central physical source.  So, the goal has been to identify common calibration substances which are consistent, inexpensive, and globally available.
+- Since each user builds their own Roast Meter, there is no way for them to calibrate against the same central physical source.  So, the goal has been to identify common calibration substances which are consistent, inexpensive, and globally available.
 - As of April 2023, the recommended reference substance is:
   - Sodium bicarbonate (e.g. baking soda)
   - This is being used due to inconsistencies found in Hario papers
   - Apply a heaping teaspoon over the sensor (aprox. 5-7g)
   - The target reading objective is around 230 on the display
-- Up until March 2023 the reference substance and target was:
+- Up until March 2023 the reference substance was:
   - Hario V60 untabbed natural (unbleached) filter paper
   - Cut into 16mm (⅝ inch) discs from a single layer of the filter paper
   - 10 discs placed on the sensor and held in place with light pressure
@@ -64,14 +64,14 @@ Ideally, calibration of each Roast Meter would be done against reference meters 
 - Repeat the calibration process until the display shows the reference substance is in the target range.
 
 ## How often to recalibrate
-- TBD
+- As of 2024, there appears to be insignificant drift of the electronics among users.  So there is no recommended schedule for recalibration.
 
 # Taking Coffee Readings
 
 ## See General Usage Instructions
 
 ## Coffees
-- The color will change with the age of a roast. When possible, try to measure a coffee at the same age.
+- The color will change with the age of a roast and storage conditions. When possible, try to measure a coffee at the same age and storage conditions.
 - For roasters, general best practices are to test within 1-2 hours after roasting.  Try to measure at consistent post-roast times.
 
 ## Grinders and grind range
@@ -80,9 +80,9 @@ Consistent grinding to an appropriate particle size is very important.  There ca
 - The Roast Meter reads reflected light from tamped coffee placed on the sensor glass.
 - The grind of a single coffee may cause different Roast Meter readings. There are multiple factors which can cause this:
   - Different grinder burr sets create different particle size distributions, which may lead to different results even if using the same micron size setting
-  - Coffee origins, roast levels, and age of roast may influence resulting grind sizes and particle distributions within the same burr set.
+  - Coffee origins, roast levels, storage, and age of roast may influence resulting grind sizes and particle distributions within the same burr set.
 - When precise results are needed, sieve ground coffee before measuring. Sieving also helps remove chaff that may affect readings.
-- Initial results as of April 2023 indicate sieved grind sizes of <500 microns generate repeatable readings on the Roast Meter. This may change as more data comes in.  
+- Testing results indicate sieved grind sizes of <500 microns generate repeatable readings on the Roast Meter. This may change as more data comes in.  
 - For those that lack sieves or other grind size measuring equipment, grind to as fine a grind as possible and use that setting consistently. (e.g. fine espresso or Turkish grind level). But, do not grind so fine that you start getting clumps.
 
 ## Testing
@@ -106,4 +106,4 @@ As an example, for each coffee to be tested remove (3) separate samples of 5gr e
 2) Münchow, M. (n.d.). Variation analysis of roast colour measurement. CoffeeMind. Retrieved April 9, 2023, from [https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/](https://coffee-mind.com/variation-analysis-of-roast-colour-measurement/)
 
 ‌
-Rev. 1.0 3
+Rev. 2.0
