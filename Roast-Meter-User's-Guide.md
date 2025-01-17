@@ -41,7 +41,7 @@ Regardless of whether you are calibrating or taking measurements, please follow 
 Ideally, calibration of each Roast Meter would be done against reference meters and substances.  But since it is an open source and owner-built device this is not possible.  So, calibration is instead achieved by proxy using commonly available reference substances and reference range targets for those substances.  These targets were derived from initial testing with the CM100 and are updated using crowdsourced data from users.
 
 ## Reference Sources
-- Since each user builds their own Roast Meter, there is no way for them to calibrate against the exact same physical source.  So, the goal has been to identify common calibration substances which are consistent, inexpensive, and globally available.
+- Since each user builds their own Roast Meter, there is no way for them to calibrate against the exact same central physical source.  So, the goal has been to identify common calibration substances which are consistent, inexpensive, and globally available.
 - As of April 2023, the recommended reference substance is:
   - Sodium bicarbonate (e.g. baking soda)
   - This is being used due to inconsistencies found in Hario papers
